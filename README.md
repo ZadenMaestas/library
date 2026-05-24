@@ -1,3 +1,4 @@
+# This project is now archived due to being out of date compared to my [BookNook Project](https://booknook.zaden.dev/)
 # Library
 
 A clean, responsive bookstore landing page built with plain HTML, CSS, and JavaScript — no frameworks, no build tools, just the fundamentals.
